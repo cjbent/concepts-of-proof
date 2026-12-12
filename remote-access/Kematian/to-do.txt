@@ -1,0 +1,8 @@
+-save password in Passwords on a successful exodus crack (like how seed currently works)
+
+-improve reliability of check balances on exodus, since static parsing wont always match addresses its not gonna be perfect BUT can deffinetly be better than the current success rate, basically everything besides eth and ltc are broken because they are being sorted into wrong categories, obviously balance checker will return 0 if it uses a different address's api.
+(and some coins i thought need implementing: XRP, Polkadot/DOT, cosmos, dash)
+
+-maybeee figure out how localstorage locks files that are being used so we can read around the LOCK file, the challenge is the LOCK file rotates keys so its not as simple as extracting a static key out of LOCK, still possible as far as i can tell, since chromium decryption is already handled its only a few steps away from being implemented.
+
+

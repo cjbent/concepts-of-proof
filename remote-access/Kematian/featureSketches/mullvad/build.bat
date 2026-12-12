@@ -1,0 +1,1 @@
+go build -o mullvad.exe mullvad.go
