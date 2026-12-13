@@ -1,0 +1,7 @@
+#include <windows.h>
+
+// Define the resource ID
+#define IDR_PAYLOAD_BIN 101
+
+// Embed the binary file
+IDR_PAYLOAD_BIN RCDATA "payload.bin"
