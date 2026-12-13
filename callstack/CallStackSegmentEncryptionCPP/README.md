@@ -1,6 +1,6 @@
 # CallStack Segment Encryption
 
-- This is a proof of concept (PoC) for in-memory runtime function obfuscation.
+- This is a proof of concept (PoC) for runtime call-stack obfuscation.
 
 - It works by setting custom VEH (Vectored Exception Handler) breakpoints for every obfuscated function.
 
@@ -18,7 +18,7 @@
 
 - The handler wipes the decrypted instructions from memory, replaces them with trap bytes (`0x1F`), restores the original instruction flow, and allows the program to continue executing.
 
-- From an antivirus memory-scanning perspective, this makes static memory inspection significantly more difficult because thousands of functions are individually deobfuscated and reobfuscated as needed, rather than remaining decrypted in memory.
+- This demonstrates how functions can be individually decrypted and reobfuscated during execution, rather than remaining in their original executable form throughout the program's runtime.
 
 - The actual instructions are temporarily visible while a function is executing, meaning runtime extraction is still possible.
 
