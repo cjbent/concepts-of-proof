@@ -158,7 +158,7 @@ set "PLUGIN_SIGN_KEY=plugin-signing.key"
 if defined PLUGIN_SIGN_KEY (
   where bun >nul 2>&1
   if not errorlevel 1 (
-    set "SIGN_SCRIPT=%USERPROFILE%\Downloads\concept\rats\overlord\Overlord-main\Overlord-Server\scripts\plugin-sign.ts"
+    set "SIGN_SCRIPT=%~dp0..\Overlord\Overlord-Server\scripts\plugin-sign.ts"
     if exist "!SIGN_SCRIPT!" (
       echo [sign] Signing with key: %PLUGIN_SIGN_KEY%
       bun run "!SIGN_SCRIPT!" --key "%PLUGIN_SIGN_KEY%" "%ZIP_OUT%"

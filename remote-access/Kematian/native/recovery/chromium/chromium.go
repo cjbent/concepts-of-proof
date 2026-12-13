@@ -186,9 +186,7 @@ func ExtractLocalStore(
 					expiresUTC = (unixSeconds + 11644473600) * 1000000
 				}
 			}
-		}else {
-					logf("[ META MISSED] origin=%s key=%s value=%s", origin, key, storedValue)
-				}
+		}
 
 		results = append(results, types.LocalStoreResult{
 			Origin:     origin,
