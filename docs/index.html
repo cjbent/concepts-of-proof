@@ -18,9 +18,9 @@
   <div class="site-shell">
     <header class="topbar">
       <a class="identity" href="#top" aria-label="Concepts of Proof home">
-        <span class="identity-mark">CP</span>
+        <span class="identity-mark">CoP</span>
         <span class="identity-copy">
-          <strong>concepts-of-proof</strong>
+          <strong>Concepts-of-Proof</strong>
           <small>PROJECT ARCHIVE</small>
         </span>
       </a>
@@ -60,7 +60,7 @@
           <div class="eyebrow">THE COLLECTION</div>
           <h2>Projects<span class="heading-period">.</span></h2>
         </div>
-        <p>Selected work, proof of concepts, utilities, and larger projects. Each entry links back to the repository.</p>
+        <p>Selected work, proof of concepts, utilities, and larger projects. Each project links directly to its README.</p>
       </section>
 
       <section class="project-grid" aria-label="Project categories">
@@ -69,8 +69,8 @@
           <h3>Callstack</h3>
           <p class="category-summary">Experiments involving call-stack structure, spoofing, and runtime obfuscation.</p>
           <div class="project-list">
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>StackSpoofingC</b><small>Windows x64 call-stack spoofing PoC</small></span><i>↗</i></a>
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>CallStackSegmentEncryptionCPP</b><small>Runtime function encryption and VEH-based call-stack obfuscation</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/callstack/CallStackSpoofingC/README.md" target="_blank" rel="noreferrer"><span><b>CallStackSpoofingC</b><small>A proof of concept demonstrating call-stack spoofing on Windows x64.</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/callstack/CallStackSegmentEncryptionCPP/README.md" target="_blank" rel="noreferrer"><span><b>CallStackSegmentEncryptionCPP</b><small>A proof of concept for call-stack obfuscation using runtime function encryption and a vectored exception handler.</small></span><i>↗</i></a>
           </div>
         </article>
 
@@ -79,8 +79,8 @@
           <h3>Syscalls</h3>
           <p class="category-summary">Custom C and MASM implementations exploring direct and indirect system calls.</p>
           <div class="project-list">
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>DirectSyscallsC</b><small>Direct system call invocation</small></span><i>↗</i></a>
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>IndirectSyscallsC</b><small>Indirect system call invocation</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/syscalls/DirectSyscallsC/README.md" target="_blank" rel="noreferrer"><span><b>DirectSyscallsC</b><small>Demonstrates direct system call invocation using custom C and MASM routines.</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/syscalls/IndirectSyscallsC/README.md" target="_blank" rel="noreferrer"><span><b>IndirectSyscallsC</b><small>Demonstrates indirect system call invocation using custom C and MASM routines.</small></span><i>↗</i></a>
           </div>
         </article>
 
@@ -89,7 +89,8 @@
           <h3>Memory</h3>
           <p class="category-summary">Research and proof-of-concept work involving process memory and execution mechanisms.</p>
           <div class="project-list">
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>CallbackTableOverwriteInjection</b><small>Threadless injection through GUI callback dispatch</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/memory/CallbackTableOverwriteInjection/README.md" target="_blank" rel="noreferrer"><span><b>CallbackTableOverwriteInjection</b><small>Demonstrates overwriting a GUI callback pointer to achieve threadless injection, avoiding thread-event logging and using existing window message handling.</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/memory/ThreadContextRedirectionInjection/README.md" target="_blank" rel="noreferrer"><span><b>ThreadContextRedirectionInjection</b><small>Demonstrates redirecting an existing target thread's instruction pointer to transfer execution without creating a new remote thread.</small></span><i>↗</i></a>
           </div>
         </article>
 
@@ -98,9 +99,9 @@
           <h3>Tools</h3>
           <p class="category-summary">Small utilities and supporting tools built for development, testing, and experimentation.</p>
           <div class="project-list">
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>DonutShellcodeBAT</b><small>Executable-to-shellcode batch utility</small></span><i>↗</i></a>
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>DiscordTokenInfoPY</b><small>Python account-information utility</small></span><i>↗</i></a>
-            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof" target="_blank" rel="noreferrer"><span><b>ClipperC</b><small>Lightweight Windows clipboard utility</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/tools/DonutShellcodeBAT/README.md" target="_blank" rel="noreferrer"><span><b>DonutShellcodeBAT</b><small>A batch utility for converting executables into position-independent shellcode.</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/tools/DiscordTokenInfoPY/README.md" target="_blank" rel="noreferrer"><span><b>DiscordTokenInfoPY</b><small>A Python utility for retrieving and displaying Discord account information via API.</small></span><i>↗</i></a>
+            <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/tools/ClipperC/README.md" target="_blank" rel="noreferrer"><span><b>ClipperC</b><small>A lightweight Windows clipboard-monitoring utility, useful for testing shellcode.</small></span><i>↗</i></a>
           </div>
         </article>
 
@@ -112,15 +113,15 @@
               <p class="category-summary">Larger projects focused on remote administration and modular native plugin architecture.</p>
             </div>
             <div class="project-list">
-              <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/tree/main/remote-access/Overlord" target="_blank" rel="noreferrer"><span><b>Overlord</b><small>Remote administration platform with a server, operator panel, and native agents. Includes my modifications and additions.</small></span><i>↗</i></a>
-              <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/tree/main/remote-access/Overlord/plugins/kematian" target="_blank" rel="noreferrer"><span><b>Kematian <em>OVERLORD PLUGIN</em></b><small>Windows-focused native plugin exploring browser data recovery and plugin architecture.</small></span><i>↗</i></a>
+              <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/remote-access/Overlord/README.md" target="_blank" rel="noreferrer"><span><b>Overlord</b><small>A remote administration platform featuring a server, web-based operator panel, and native agents. Includes my modifications and additions.</small></span><i>↗</i></a>
+              <a class="project-row" href="https://github.com/cjbent/concepts-of-proof/blob/main/remote-access/Overlord/plugins/kematian/README.md" target="_blank" rel="noreferrer"><span><b>Kematian <em>OVERLORD PLUGIN</em></b><small>A modular Windows-focused native plugin project built with Go, Rust, C/C++, and JavaScript, exploring browser data recovery and native plugin architecture.</small></span><i>↗</i></a>
             </div>
           </div>
         </article>
       </section>
 
       <section class="about-band" id="about">
-        <div class="about-label"><span class="eyebrow">ABOUT THIS COLLECTION</span><span class="about-mark">CP.</span></div>
+        <div class="about-label"><span class="eyebrow">ABOUT THIS COLLECTION</span><span class="about-mark">CoP.</span></div>
         <div class="about-copy">
           <h2>Built to explore.<br><span>Made to understand.</span></h2>
           <p>An evolving collection of projects created over time. Some are focused proof of concepts; others are larger applications and utilities. Visit the repository for source code and individual project documentation.</p>
