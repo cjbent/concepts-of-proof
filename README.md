@@ -5,7 +5,7 @@ A collection of various projects I've created over the years, covering different
 ## Projects
 
 ### Callstack
-- **StackSpoofingC** — A proof of concept demonstrating call-stack spoofing on Windows x64.
+- **CallStackSpoofingC** — A proof of concept demonstrating call-stack spoofing on Windows x64.
 - **CallStackSegmentEncryptionCPP** — A proof of concept for call-stack obfuscation using runtime function encryption and a vectored exception handler.
 
 ### Syscalls
